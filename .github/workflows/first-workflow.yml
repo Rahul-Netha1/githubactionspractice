@@ -1,20 +1,21 @@
-name: First GitHub Actions Workflow
+name: Manual GitHub Actions Workflow
 
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
-  first-job:
+  manual-job:
     runs-on: ubuntu-latest
 
     steps:
       - name: Welcome Message
-        run: echo "Hello GitHub Actions!"
+        run: echo "Welcome to GitHub Actions Manual Execution!"
 
-      - name: Show Date
+      - name: Display Date
         run: date
 
-      - name: Show Git Version
+      - name: Display User
+        run: echo "This workflow was triggered manually."
+
+      - name: Display Git Version
         run: git --version
