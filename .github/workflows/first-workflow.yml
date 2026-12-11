@@ -1,0 +1,22 @@
+cat > .github/workflows/first-workflow.yml <<'EOF'
+name: First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello GitHub Actions!"
+
+      - name: Show Date
+        run: date
+
+      - name: Show Git Version
+        run: git --version
+EOF
